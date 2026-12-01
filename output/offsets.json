@@ -1,44 +1,40 @@
 {
   "client.dll": {
-    "dwCSGOInput": 37052608,
-    "dwEntityList": 38696576,
-    "dwGameEntitySystem": 38696576,
-    "dwGameEntitySystem_highestEntityIndex": 8336,
-    "dwGameRules": 36966376,
-    "dwGlobalVars": 33953488,
-    "dwGlowManager": 36953568,
-    "dwLocalPlayerController": 36832624,
-    "dwLocalPlayerPawn": 36967720,
-    "dwPlantedC4": 37027368,
-    "dwPrediction": 36967472,
-    "dwSensitivity": 36956408,
-    "dwSensitivity_sensitivity": 88,
-    "dwViewAngles": 37054280,
-    "dwViewMatrix": 36989376,
-    "dwViewRender": 36990320,
-    "dwWeaponC4": 36433176
+    "dwCSGOInput": 39273824,
+    "dwEntityList": 40977840,
+    "dwGameEntitySystem": 40977840,
+    "dwGameEntitySystem_highestEntityIndex": 8480,
+    "dwGameRules": 39183352,
+    "dwGlobalVars": 35826384,
+    "dwGlowManager": 39170320,
+    "dwLocalPlayerController": 39019264,
+    "dwLocalPlayerPawn": 39185080,
+    "dwPrediction": 39184832,
+    "dwViewAngles": 39275496,
+    "dwViewMatrix": 39207888,
+    "dwViewRender": 39210392,
+    "dwWeaponC4": 38546432
   },
   "engine2.dll": {
-    "dwBuildNumber": 6343796,
-    "dwNetworkGameClient": 9478560,
-    "dwNetworkGameClient_clientTickCount": 888,
+    "dwBuildNumber": 7023900,
+    "dwNetworkGameClient": 10156912,
+    "dwNetworkGameClient_clientTickCount": 920,
     "dwNetworkGameClient_deltaTick": 588,
-    "dwNetworkGameClient_isBackgroundMap": 2888735,
+    "dwNetworkGameClient_isBackgroundMap": 2888767,
     "dwNetworkGameClient_localPlayer": 248,
     "dwNetworkGameClient_maxClients": 576,
     "dwNetworkGameClient_serverTickCount": 588,
     "dwNetworkGameClient_signOnState": 560,
-    "dwWindowHeight": 9496004,
-    "dwWindowWidth": 9496000
+    "dwWindowHeight": 10175188,
+    "dwWindowWidth": 10175184
   },
   "inputsystem.dll": {
-    "dwInputSystem": 273232
+    "dwInputSystem": 289728
   },
   "matchmaking.dll": {
-    "dwGameTypes": 1773440
+    "dwGameTypes": 1765312
   },
   "soundsystem.dll": {
-    "dwSoundSystem": 5317472,
-    "dwSoundSystem_engineViewData": 124
+    "dwSoundSystem": 5448816
   }
 }
